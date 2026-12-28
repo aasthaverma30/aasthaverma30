@@ -1,64 +1,63 @@
-# Hi, I'm Aastha
+# Aastha Verma
 
-**An end-to-end marketer who builds her own growth tools.**
+I run ads. Then I build the software that runs them without me.
 
-Most marketers hand "automate this" to an engineer and wait. I ship the ads, write the copy, run the funnel - and when the tool I need doesn't exist, I build it myself. That's the gap between the campaign dashboards below and the two SaaS products further down.
+Most marketers hand the automation to an engineer and wait. I don't have that problem, because I am the engineer too. When a tool doesn't exist, I build it. Below are the campaigns and the two products that came out of asking "why am I paying for this."
 
-Currently **Digital Marketing & Growth Specialist @ Anakage**, running paid acquisition, lead gen, and outreach automation end to end.
+Currently Digital Marketing & Growth Specialist at Anakage.
 
----
+## The numbers
 
-## Numbers from real campaigns
+These are not projections. These are campaigns I ran and the results they produced.
 
-| Metric | Result |
-|---|---|
-| MQL rate (LinkedIn Ads, Anakage) | **77%** |
-| SQL conversion | **43%** |
-| Revenue generated (LinkedIn + email + inbound) | **Rs. 61.1L** |
-| WhatsApp outreach to demo booking rate | **33%** |
-| Email open rate (personalized automation) | **40%+** |
-| Best paid-campaign CTR | **4.19%** |
-| Organic visits driven (Pinterest/UGC/SEO) | **12,000+** |
+- 77% MQL rate on LinkedIn Ads at Anakage
+- 43% SQL conversion from those same leads
+- Rs. 61.1L generated from LinkedIn, email, and inbound combined
+- 33% of WhatsApp outreach converted to a booked demo
+- 40%+ email open rate on personalized automation, not a template blast
+- 4.19% CTR on my best paid campaign
+- 228,000+ impressions from a single Meta campaign (Queska AI)
+- 32% conversion rate on a landing page I built and A/B tested myself
+- 35% CTR lift and 28% ROAS lift from one round of A/B testing
+- 12,000+ organic visits from an SEO/UGC pin strategy, zero ad spend
 
----
+If a number here looks too specific to be made up, that's because it isn't.
 
-## What I work with
+## What I actually built
 
-**Paid Media & Funnels:** Meta Ads, Google Ads, LinkedIn Ads, ROAS scaling, CAC optimization
-**Lead Gen & CRM:** Cold email, WhatsApp campaigns, HubSpot, Zoho CRM
-**AI & Automation:** n8n, Make.com, GPT workflows, prompt engineering, automated sequences
-**Analytics:** GA4, GTM, Looker Studio, A/B testing, attribution reporting
-**Web & CRO:** WordPress, landing pages, conversion copywriting, CRO testing
-**Creative:** Canva, UGC, Pinterest SEO, content planning
+Here is where it stops being slides and starts being software.
 
----
+### mail-engine
+Most teams rent a cold-email platform and hope the sender reputation holds. I built one instead: multi-provider mailboxes (Gmail, Microsoft, SMTP), DNS/DKIM/SPF checks, automated warmup pools, deliverability testing, campaign sequences, CRM-style deal tracking. This is for outbound at scale that actually needs deliverability, not a Gmail inbox with a spreadsheet taped to it.
+https://github.com/aasthaverma30/mail-engine
 
-## Products I built
+### gmail-outreach
+Not everyone needs the full warmup stack. Sometimes you just need your own Gmail to send campaigns, track who opened and clicked, and reply from one inbox instead of five tabs. So I built that version too: OAuth-connected Gmail, bulk personalized campaigns, CSV/Apollo lead import, sending-pace controls so a new account doesn't get flagged.
+https://github.com/aasthaverma30/gmail-outreach
 
-I write the growth playbook, then build the infrastructure to run it - instead of renting someone else's SaaS.
+## Three things that are true about my work
 
-### [mail-engine](https://github.com/aasthaverma30/mail-engine)
-Full in-house cold email platform: multi-provider mailboxes (Gmail/Microsoft/SMTP), DNS/DKIM/SPF health checks, automated warmup pools, deliverability testing, campaign sequences, and CRM-style deal tracking. Built for outbound at scale that needs real deliverability, not just a Gmail inbox.
+1. I don't wait for the dashboard to tell me a campaign is working. I build the tracking before the campaign launches, because a number you check after the fact is a number you can't act on.
+2. A 40%+ open rate is not luck. It's personalization at the data layer, not the subject-line layer. Anyone can write a clever subject line. Fewer people build the automation that makes every email actually relevant.
+3. I stopped treating "I need a developer for that" as a sentence I have to say. Most of what marketers wait weeks for, I now ship myself.
 
-### [gmail-outreach](https://github.com/aasthaverma30/gmail-outreach)
-Lightweight Gmail-native outreach tool: OAuth-connected Gmail sending, personalized bulk campaigns, per-account sending-pace controls, CSV/Apollo lead import, and a unified inbox with open/click tracking.
+## Skills
 
----
-
-## Campaign projects
-
-- **Queska AI** - Meta ad campaigns delivering 228K+ impressions; built and CRO-tested a landing page to a 32% conversion rate
-- **DataPrep** - WordPress build + Google Ads (4.19% CTR) with full GA4 conversion-funnel tracking
-- **Pinterest Affiliate Growth** - SEO-optimized UGC pin strategy driving 12K+ organic visits; A/B testing lifted CTR 35% and ROAS 28%
-
----
+Paid Media & Funnels: Meta Ads, Google Ads, LinkedIn Ads, ROAS scaling, CAC optimization
+Lead Gen & CRM: Cold email, WhatsApp campaigns, HubSpot, Zoho CRM
+AI & Automation: n8n, Make.com, GPT workflows, prompt engineering, automated sequences
+Analytics: GA4, GTM, Looker Studio, A/B testing, attribution reporting
+Web & CRO: WordPress, landing pages, conversion copywriting, CRO testing
+Creative: Canva, UGC, Pinterest SEO, content planning
 
 ## Certifications
 
 HubSpot Digital Marketing, B2B Lead Generation, Sales Psychology, Red Bull Sales Simulation Program, Digital Marketing (SEO/Funnels/Email/WordPress/Ads)
 
----
+## If you want to reach me
 
-## Reach me
+LinkedIn: https://www.linkedin.com/in/aastha-verma06/
+Portfolio: https://dynamic-sales-vista-13.lovable.app/
+Email: aasthaverma30kdp@gmail.com
 
-[LinkedIn](https://www.linkedin.com/in/aastha-verma06/) | [Portfolio](https://dynamic-sales-vista-13.lovable.app/) | aasthaverma30kdp@gmail.com
+I'm not going to tell you to "connect for synergies." Just message me. If the project is real, I'll answer.
