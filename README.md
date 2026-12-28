@@ -9,6 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://dynamic-sales-vista-13.lovable.app/)
 [![mail--engine](https://img.shields.io/badge/mail--engine-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/mail-engine)
 [![gmail--outreach](https://img.shields.io/badge/gmail--outreach-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/gmail-outreach)
+[![hormozi--content](https://img.shields.io/badge/hormozi--content-Claude_Skill-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/hormozi-content)
 
 ---
 
@@ -80,6 +81,11 @@ I'll give you the exact numbers, not the vague version:
 **gmail-outreach** — the Gmail-only version, for when you just need to send and track from your own inbox.
 - OAuth Gmail accounts, personalization and bulk CSV/Apollo import, per-account sending-pace limits, unified inbox with open/click tracking.
 [github.com/aasthaverma30/gmail-outreach](https://github.com/aasthaverma30/gmail-outreach)
+
+**hormozi-content** — a Claude Agent Skill that writes hooks, scripts, and sales copy in Alex and Leila Hormozi's actual measured voice.
+- Built from a 3.75M-word corpus of 597 of their YouTube videos. Not an impression of their style, a measurement of it.
+- Enforces one rule that isn't optional: real numbers only, no fabricated revenue or credentials.
+[github.com/aasthaverma30/hormozi-content](https://github.com/aasthaverma30/hormozi-content)
 
 ### 💡 Three Things That Are True About My Work
 
