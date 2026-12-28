@@ -2,6 +2,8 @@
 
 ### I ran the campaigns, then built the software to run them without me
 
+📍 India &nbsp;·&nbsp; 🌐 Open to remote work
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aastha-verma06/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aasthaverma30kdp@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://dynamic-sales-vista-13.lovable.app/)
@@ -98,6 +100,12 @@ I'll give you the exact numbers, not the vague version:
 ![B.Tech CSE](https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-003366?style=flat-square&logo=bookstack&logoColor=white)
 ![Rungta College](https://img.shields.io/badge/Rungta_College_of_Engineering_%26_Technology-Bhilai-555555?style=flat-square)
 ![2022--2026](https://img.shields.io/badge/2022-2026-9CA3AF?style=flat-square)
+
+### 🧑‍🤝‍🧑 Who I Work Best With
+
+- B2B SaaS founders who need the LinkedIn Ads to WhatsApp to demo pipeline actually built, not just "run"
+- Startups who'd rather own their outreach stack than pay for three tools that don't talk to each other
+- Teams who want a marketer that ships the landing page and the tracking, not just the ad copy
 
 ### 🎯 What I'm Looking For
 
