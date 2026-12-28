@@ -114,3 +114,11 @@ Freelance campaigns, marketing-tech collaborations, and roles in:
 LinkedIn: https://www.linkedin.com/in/aastha-verma06/
 Email: aasthaverma30kdp@gmail.com
 Portfolio: https://dynamic-sales-vista-13.lovable.app/
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aasthaverma30/aasthaverma30/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aasthaverma30/aasthaverma30/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/aasthaverma30/aasthaverma30/output/github-contribution-grid-snake.svg" />
+</picture>
