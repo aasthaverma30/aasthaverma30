@@ -55,13 +55,17 @@
 
 ### Certifications
 
-HubSpot Digital Marketing, B2B Lead Generation, Sales Psychology, Red Bull Sales Simulation Program, Digital Marketing (SEO/Funnels/Email/WordPress/Ads)
+![HubSpot Digital Marketing](https://img.shields.io/badge/HubSpot-Digital_Marketing-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![B2B Lead Generation](https://img.shields.io/badge/B2B-Lead_Generation-2E86AB?style=flat-square)
+![Sales Psychology](https://img.shields.io/badge/Sales-Psychology-6D28D9?style=flat-square)
+![Red Bull Sales Simulation](https://img.shields.io/badge/Red_Bull-Sales_Simulation_Program-D40000?style=flat-square&logo=redbull&logoColor=white)
+![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-SEO%2FFunnels%2FEmail%2FWordPress%2FAds-34A853?style=flat-square)
 
 ### Education
 
-B.Tech in Computer Science & Engineering
-Rungta College of Engineering and Technology, Bhilai
-2022 - 2026
+![B.Tech CSE](https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-003366?style=flat-square&logo=bookstack&logoColor=white)
+![Rungta College](https://img.shields.io/badge/Rungta_College_of_Engineering_%26_Technology-Bhilai-555555?style=flat-square)
+![2022--2026](https://img.shields.io/badge/2022-2026-9CA3AF?style=flat-square)
 
 ### What I'm Looking For
 
