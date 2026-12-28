@@ -3,6 +3,7 @@
 ### End-to-end marketer who builds her own growth tools
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aastha-verma06/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aasthaverma30kdp@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://dynamic-sales-vista-13.lovable.app/)
 [![mail--engine](https://img.shields.io/badge/mail--engine-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/mail-engine)
 [![gmail--outreach](https://img.shields.io/badge/gmail--outreach-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/gmail-outreach)
@@ -18,14 +19,16 @@
 
 ### Skills
 
-![Performance Marketing](https://img.shields.io/badge/Performance_Marketing-FF6B6B?style=flat-square)
-![LinkedIn Ads](https://img.shields.io/badge/LinkedIn_Ads-0077B5?style=flat-square&logo=linkedin&logoColor=white)
-![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
 ![Meta Ads](https://img.shields.io/badge/Meta_Ads-0668E1?style=flat-square&logo=meta&logoColor=white)
-![Email Deliverability](https://img.shields.io/badge/Email_Deliverability-34A853?style=flat-square&logo=gmail&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
+![LinkedIn Ads](https://img.shields.io/badge/LinkedIn_Ads-0077B5?style=flat-square&logo=linkedin&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=flat-square&logo=hubspot&logoColor=white)
+![Zoho CRM](https://img.shields.io/badge/Zoho_CRM-C8202F?style=flat-square&logo=zoho&logoColor=white)
+![GA4](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Make.com](https://img.shields.io/badge/Make.com-6D00CC?style=flat-square)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 
 ### The Numbers
 
@@ -77,4 +80,5 @@ Freelance campaigns, marketing-tech collaborations, and roles in:
 ### Let's Connect
 
 LinkedIn: https://www.linkedin.com/in/aastha-verma06/
+Email: aasthaverma30kdp@gmail.com
 Portfolio: https://dynamic-sales-vista-13.lovable.app/
