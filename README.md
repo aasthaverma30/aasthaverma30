@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aastha-verma06/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aasthaverma30kdp@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://dynamic-sales-vista-13.lovable.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://aastha-portfolio-beryl.vercel.app/)
 [![mail--engine](https://img.shields.io/badge/mail--engine-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/mail-engine)
 [![gmail--outreach](https://img.shields.io/badge/gmail--outreach-Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/gmail-outreach)
 [![hormozi--content](https://img.shields.io/badge/hormozi--content-Claude_Skill-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aasthaverma30/hormozi-content)
@@ -124,7 +124,7 @@ If you want a marketer who can also ship the product, here's what I'm looking fo
 
 LinkedIn: https://www.linkedin.com/in/aastha-verma06/
 Email: aasthaverma30kdp@gmail.com
-Portfolio: https://dynamic-sales-vista-13.lovable.app/
+Portfolio: https://aastha-portfolio-beryl.vercel.app/
 
 ---
 
